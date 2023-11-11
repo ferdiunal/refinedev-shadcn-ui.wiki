@@ -1,10 +1,10 @@
 * [Home](../wiki/Home)
 * [Install](../wiki/Install)
 * CURD
-    * [List](../wiki/List)
     * [Create](../wiki/Create)
     * [Edit](../wiki/Edit)
     * [Show](../wiki/Show)
+    * [List](../wiki/List)
 * Components
-    * [Show](../wiki/Table)
+    * [Table](../wiki/Table)
     * [Show](../wiki/Form)
