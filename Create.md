@@ -1,4 +1,4 @@
-You can use the code example below for the Create form.
+You can use the code example below for the Create Page.
 
 ```tsx
 // src/components/PostForm.tsx
