@@ -8,6 +8,6 @@
     -   [List](../wiki/Curd-List)
 
 -   Components
-    -   [Table](../wiki/Component-Table)
     -   [Form](../wiki/Component-Form)
     -   [Show](../wiki/Component-Show)
+    -   [Table](../wiki/Component-Table)
