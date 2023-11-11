@@ -119,3 +119,24 @@ const table = useTable({
 | enableHiding  | boolean                                                                                                                     | Determines whether the column will be shown or not.                            |
 | filter        | React.FC<TableFilterProps<BaseRecord>>                                                                                      | You can filter the columns by using ready filter components.                   |
 | cell          | [`ColumnDefTemplate<CellContext<TData, TValue>>`](https://tanstack.com/table/v8/docs/api/core/column-def#cell)              | You should use this column to use the data in the column in different formats. |
+
+---
+
+# Filter
+
+You can use the Table.Filter.Search component below for full text search.
+
+```tsx
+<Table.Filter.Search {...props} title="Search Title" />
+```
+
+How to use:
+
+```tsx
+<Table.Column
+    ...
+    filter={(props: TableFilterProps) => (
+        <Table.Filter.Search {...props} title="Search Title" />
+    )}
+/>
+```
