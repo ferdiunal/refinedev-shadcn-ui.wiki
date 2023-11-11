@@ -124,10 +124,12 @@ const table = useTable({
 
 # Filter
 
+### Search
+
 You can use the Table.Filter.Search component below for full text search.
 
 ```tsx
-<Table.Filter.Search {...props} title="Search Title" />
+<Table.Filter.Search title="Search Title" />
 ```
 
 How to use:
@@ -139,4 +141,75 @@ How to use:
         <Table.Filter.Search {...props} title="Search Title" />
     )}
 />
+```
+
+### Dropdown
+
+You can use the Table.Filter.Dropdown component below for dropdown.
+
+```tsx
+<Table.Filter.Dropdown
+    options={[
+        {
+            label: "Published",
+            value: "published",
+        },
+        {
+            label: "Draft",
+            value: "draft",
+        },
+        {
+            label: "Rejected",
+            value: "rejected",
+        },
+    ]}
+/>
+```
+
+How to use:
+
+```tsx
+<Table.Column
+    ...
+    filter={(props: TableFilterProps) => (
+        <Table.Filter.Dropdown
+            {...props}
+            options={[
+                {
+                    label: "Published",
+                    value: "published",
+                },
+                {
+                    label: "Draft",
+                    value: "draft",
+                },
+                {
+                    label: "Rejected",
+                    value: "rejected",
+                },
+            ]}
+        />
+    )}
+/>
+
+```
+
+### Dropdown
+
+You can use the Table.Filter.DateRangePicker component below for DateRangePicker.
+
+```tsx
+<Table.Filter.DateRangePicker {...props} align="end" />
+```
+
+How to use:
+
+```tsx
+<Table.Column
+    ...
+    filter={(props: TableFilterProps) => (
+        <Table.Filter.DateRangePicker {...props} align="end" />
+    )}
+/>
+
 ```
