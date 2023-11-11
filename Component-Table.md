@@ -14,7 +14,7 @@ const table = useTable({
 <Table table={table}>{/* Table columns are used here. */}</Table>;
 ```
 
-# Props
+### Props
 
 | props | type   | description            |
 | ----- | ------ | ---------------------- |
@@ -109,16 +109,16 @@ const table = useTable({
 </Table>;
 ```
 
-# Props
+### Props
 
-| props         | type                                                                                                                        | description                                                                    |
-| ------------- | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| header        | string / [`FC<{table: UseTableReturnType<TData, TError>;}>`](https://tanstack.com/table/v8/docs/api/core/column-def#header) | Text of the table column                                                       |
-| accessorKey   | string                                                                                                                      | The key of the row object to use when extracting the value for the column.     |
-| enableSorting | boolean                                                                                                                     | Use the sort property on a defined column                                      |
-| enableHiding  | boolean                                                                                                                     | Determines whether the column will be shown or not.                            |
-| filter        | React.FC<TableFilterProps<BaseRecord>>                                                                                      | You can filter the columns by using ready filter components.                   |
-| cell          | [`ColumnDefTemplate<CellContext<TData, TValue>>`](https://tanstack.com/table/v8/docs/api/core/column-def#cell)              | You should use this column to use the data in the column in different formats. |
+| props         | type                                                                                                                         | description                                                                    |
+| ------------- | ---------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| header        | string \| [`FC<{table: UseTableReturnType<TData, TError>;}>`](https://tanstack.com/table/v8/docs/api/core/column-def#header) | Text of the table column                                                       |
+| accessorKey   | string                                                                                                                       | The key of the row object to use when extracting the value for the column.     |
+| enableSorting | boolean                                                                                                                      | Use the sort property on a defined column                                      |
+| enableHiding  | boolean                                                                                                                      | Determines whether the column will be shown or not.                            |
+| filter        | React.FC<TableFilterProps<BaseRecord>>                                                                                       | You can filter the columns by using ready filter components.                   |
+| cell          | [`ColumnDefTemplate<CellContext<TData, TValue>>`](https://tanstack.com/table/v8/docs/api/core/column-def#cell)               | You should use this column to use the data in the column in different formats. |
 
 ---
 
