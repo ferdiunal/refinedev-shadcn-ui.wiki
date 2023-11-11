@@ -5,4 +5,6 @@
     * [Create](../wiki/Create)
     * [Edit](../wiki/Edit)
     * [Show](../wiki/Show)
-* [Components](../wiki/Components)
+* Components
+    * [Show](../wiki/Table)
+    * [Show](../wiki/Form)
