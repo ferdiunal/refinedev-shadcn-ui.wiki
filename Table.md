@@ -213,3 +213,43 @@ How to use:
 />
 
 ```
+
+# Actions
+
+You can use the component prepared by default by using the component below to add a button etc. for action operation to each column in the table. Another option is to create a custom component with fragment or div.
+
+```tsx
+<Table.Actions>{/* Table Action Buttons are here. */}</Table.Actions>
+```
+
+How to use:
+
+```tsx
+<Table.Column
+    ...
+    cell={({ row: { original } }) => (
+        <Table.Actions>
+            <Table.ShowAction
+                title="Detail"
+                row={original}
+                resource="posts"
+                icon={<Eye size={16} />}
+            />
+            <Table.EditAction
+                title="Edit"
+                row={original}
+                resource="posts"
+                icon={<Edit size={16} />}
+            />
+            <Table.DeleteAction
+                title="Delete"
+                row={original}
+                withForceDelete={true}
+                resource="posts"
+                icon={<Trash2 size={16} />}
+            />
+        </Table.Actions>
+    )}
+/>
+
+```
