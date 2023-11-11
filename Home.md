@@ -1,3 +1,3 @@
-Hello, the theme I created for refinedev is the document I prepared for the package. The document is still very new. I added information about how to use the basic components. As we develop, the content will improve.
+Hello, this is the document I prepared for the theme package I created for refinedev. The document is still very new. I added information about how to use the basic components. I will keep the document updated as I develop.
 
 Thank you for your understanding.
