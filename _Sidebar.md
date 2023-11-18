@@ -1,13 +1,13 @@
 ## Table of Content
 
--   [Home](/wiki/Home)
--   [Install](/wiki/Install)
+-   [Home](/refinedev-shadcn-ui/wiki/Home)
+-   [Install](/refinedev-shadcn-ui/wiki/Install)
 -   CURD
-    -   [Create](/wiki/Curd-Create)
-    -   [Edit](/wiki/Curd-Edit)
-    -   [Show](/wiki/Curd-Show)
-    -   [List](/wiki/Curd-List)
+    -   [Create](/refinedev-shadcn-ui/wiki/Curd-Create)
+    -   [Edit](/refinedev-shadcn-ui/wiki/Curd-Edit)
+    -   [Show](/refinedev-shadcn-ui/wiki/Curd-Show)
+    -   [List](/refinedev-shadcn-ui/wiki/Curd-List)
 -   Components
-    -   [Form](/wiki/Component-Form)
-    -   [Show](/wiki/Component-Show)
-    -   [Table](/wiki/Component-Table)
+    -   [Form](/refinedev-shadcn-ui/wiki/Component-Form)
+    -   [Show](/refinedev-shadcn-ui/wiki/Component-Show)
+    -   [Table](/refinedev-shadcn-ui/wiki/Component-Table)
