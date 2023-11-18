@@ -21,31 +21,54 @@ export const PostList: FC = () => {
         <List>
             <Table table={table}>
                 <Table.Column
-                    dataIndex={"select"}
                     accessorKey="id"
+                    id={"select"}
+                    header={({ table }) => (
+                        <Table.CheckAll table={table}>
+                            <Shadcn.CommandItem
+                                onSelect={() => alert("Delete Selected")}
+                            >
+                                Delete Selected (
+                                {table.getSelectedRowModel().rows.length}){" "}
+                                {friendly(
+                                    "Row",
+                                    table.getSelectedRowModel().rows.length > 1
+                                        ? "plural"
+                                        : "singular",
+                                )}
+                            </Shadcn.CommandItem>
+                        </Table.CheckAll>
+                    )}
+                    cell={({ row }) => (
+                        <Shadcn.Checkbox
+                            className="translate-y-[2px]"
+                            checked={row.getIsSelected()}
+                            onCheckedChange={(value) =>
+                                row.toggleSelected(!!value)
+                            }
+                            aria-label="Select row"
+                            key={`checkbox-${row.original.id}`}
+                        />
+                    )}
                 />
-                <Table.Column
-                    header={"ID"}
-                    dataIndex={"id"}
-                    accessorKey="id"
-                />
+                <Table.Column header={"ID"} id={"id"} accessorKey="id" />
                 <Table.Column
                     header={"Title"}
-                    dataIndex={"title"}
+                    id={"title"}
                     accessorKey="title"
                 />
                 <Table.Column
                     header={"Status"}
-                    dataIndex={"status"}
+                    id={"status"}
                     accessorKey="status"
                 />
                 <Table.Column
                     header={"CreatedAt"}
-                    dataIndex={"createdAt"}
+                    id={"createdAt"}
                     accessorKey="createdAt"
                 />
                 <Table.Column
-                    dataIndex={"actions"}
+                    id={"actions"}
                     accessorKey={"id"}
                     cell={({ row: { original } }) => (
                         <Table.Actions>
